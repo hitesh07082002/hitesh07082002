@@ -17,4 +17,4 @@ Python, Go, TypeScript, C++ · FastAPI, Django · Kubernetes, Docker, Ansible, T
 
 ### Elsewhere
 
-[hiteshsadhwani.com](https://hiteshsadhwani.com) · [LinkedIn](https://www.linkedin.com/in/hiteshsadhwani777/)
+[hiteshsadhwani.com](https://hiteshsadhwani.com) · [LinkedIn](https://www.linkedin.com/in/hiteshsadhwani777/) · [LeetCode](https://leetcode.com/u/Hs9320/)
